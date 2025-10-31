@@ -1,0 +1,7 @@
+{
+  "databaseURL": "https://healthcare-4364b-default-rtdb.firebaseio.com",
+  "rules": {
+    ".read": true,
+    ".write": true
+  }
+}

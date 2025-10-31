@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SREE SAI SARAN TRUST - Health Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>SREE SAI SARAN TRUST - Health Tracker</h1>
+
+    <div class="form">
+      <input type="text" id="elderlyId" placeholder="Elderly ID" />
+      <input type="number" id="age" placeholder="Age" />
+      <input type="text" id="residentName" placeholder="Name" />
+      <select id="status">
+        <option value="">Select Status</option>
+        <option value="Healthy">Healthy</option>
+        <option value="Sick">Sick</option>
+        <option value="Critical">Critical</option>
+      </select>
+      <input type="text" id="notes" placeholder="Notes" />
+      <button id="submitBtn">Submit</button>
+    </div>
+
+    <h2>Health Status Log</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Elderly ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Status</th>
+          <th>Notes</th>
+          <th>Time</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="logsTable">
+        <tr><td colspan="7" style="text-align:center;">Loading logs...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
